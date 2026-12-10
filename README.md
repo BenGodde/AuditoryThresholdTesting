@@ -19,7 +19,7 @@ not now.
 Thanks to Eshaal Rashid who wrote the first pilot code in psychopy.
 
 ## License
-tbc
+GPL-3.0 license
 
 ## Project status
-tbc
+beta version
